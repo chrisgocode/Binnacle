@@ -112,6 +112,6 @@ Debug builds accept these launch arguments:
 | `-hostCode ABCD2345 -linkPort 45999` | Receives, for linking two simulators |
 | `-sendCode ABCD2345 -linkPort 45999` | Sends |
 
-## Credits
+## License
 
-The detection model and the bundled map data have their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT, see [LICENSE](LICENSE). The detection model and the bundled map data have their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
